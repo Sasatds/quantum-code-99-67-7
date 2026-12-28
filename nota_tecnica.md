@@ -1,8 +1,9 @@
 # An Explicit Pure Binary Quantum Stabilizer Code `[[99, 67, 7]]_2`
 
 **Author:** Salvador Torres Gomis  
+**ORCID:** [0009-0005-7941-3127](https://orcid.org/0009-0005-7941-3127)  
 **Affiliation:** Independent Researcher, Alicante, Spain  
-**Contact:** `salva30cnp@gmail.com` · GitHub: `https://github.com/Sasatds`  
+**Contact:** `contact@stgomis.com` · GitHub: `https://github.com/Sasatds`  
 **Date:** December 28, 2026  
 
 ---
