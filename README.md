@@ -2,7 +2,7 @@
 
 Explicit construction and exhaustive exact verification of a **pure binary stabilizer quantum error-correcting code** with parameters **`[[99, 67, 7]]_2`** ($n = 99$ physical qubits, $k = 67$ logical qubits, $r = 32$ independent stabilizer generators, exact minimum distance $d = 7$).
 
-- **Author:** Salvador Torres Gomis (Alicante, Spain; `salva30cnp@gmail.com`)
+- **Author:** Salvador Torres Gomis ([ORCID 0009-0005-7941-3127](https://orcid.org/0009-0005-7941-3127)) (Alicante, Spain; `salva30cnp@gmail.com`)
 - **Date:** December 28, 2026
 - **Generator file SHA-256:** `b4dde66aedd72e9b714b218b1ce14d72322737707bb6bdd5e2f87671c2fc9b8c`
 - **Zenodo DOI:** `[TO BE FILLED UPON ZENODO DEPOSIT]`
